@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Personal portfolio website showcasing profile, CV, education, technical expertise, projects, and contact info with live articles and weather." />
+<meta name="author" content="Elsa Varghese" />
+<title>Elsa Varghese — Portfolio</title>
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script defer src="js/script.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-container">
+    <a class="brand" href="index.html">Elsa Varghese</a>
+    <nav class="main-nav" aria-label="Primary">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <ul id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="education.html">Education & Technical Expertise</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<main class="container">
+  <header class="page-header">
+    <h1>Projects</h1>
+    <p class="muted">Click a project to preview details (powered by jQuery).</p>
+  </header>
+
+  <section class="projects">
+    <aside class="thumbs">
+      <button class="thumb" data-title="Web Development" data-description="A full stack web application developed for a beauty store offering
+       purchases & bookings. Tech: Python, Django, HTML, CSS, Bootstrap, SQLite/MySQL." data-image="images/project1.png">
+        <img src="images/project1.png" alt="Project One thumbnail">
+        <span>Web Development</span>
+      </button>
+      <button class="thumb" data-title="Car Dataset Prediction" data-description="A machine learning project that predicts car prices using various features such as 
+       engine size, mileage, year of manufacture, and fuel type. 
+       Technologies: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook." data-image="images/project2.png">
+        <img src="images/project2.png" alt="Project Two thumbnail">
+        <span>Car Dataset Prediction</span>
+      </button>
+    </aside>
+
+    <article class="preview card" id="project-preview">
+      <img id="project-image" src="images/project1.png" alt="Selected project image">
+      <div>
+        <h2 id="project-title">Web Development</h2>
+        <p id="project-description">"A full stack web application developed for a beauty store offering purchases 
+          & bookings. Tech: Python, Django, HTML, CSS, Bootstrap, SQLite/MySQL."</p>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy <span id="year">2025</span> Elsa Varghese — Built with HTML5, CSS, JavaScript, and jQuery. Hosted on GitHub Pages.</p>
+  </div>
+</footer>
+
+</body>
+</html>
